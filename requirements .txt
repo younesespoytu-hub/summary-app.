@@ -1,6 +1,0 @@
-streamlit
-google-genai
-fpdf2
-uharfbuzz
-pypdf
-pillow

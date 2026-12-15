@@ -1,6 +1,0 @@
-streamlit
-anthropic
-fpdf2
-uharfbuzz
-pypdf
-pillow
